@@ -33,5 +33,15 @@
     "HeightMapsEnable": true,
     "DebugInfo": true,
     "DebugInfoLevel": 100,
-	"DefaultLanguage" : "en_us"
+    "DefaultLanguage": "en_us",
+    "Registry": {
+        "Enabled": false,
+        "Url": "http://localhost:5080",
+        "Token": "dev-secret",
+        "Version": "1.2",
+        "ServerId": "eu-1",
+        "ServerName": "ArcheaAge EU-1",
+        "MaxPlayers": 500,
+        "IntervalSeconds": 15
+    }
 }

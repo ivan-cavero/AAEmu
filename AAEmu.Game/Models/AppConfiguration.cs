@@ -41,6 +41,7 @@ public partial class AppConfiguration
     public SpecialtyConfig Specialty { get; set; } = new();
     public ScriptsConfig Scripts { get; set; } = new();
     public JusticeConfig Justice { get; set; } = new();
+    public RegistryConfig Registry { get; set; } = new();
     public string DefaultLanguage { get; set; } = "en_us";
     public bool DebugInfo { get; set; } = true;
     public uint DebugInfoLevel { get; set; } = 100;
@@ -62,5 +63,21 @@ public partial class AppConfiguration
         /// updates without proper review.
         /// </summary>
         public bool AutoApplyUpdates { get; set; }
+    }
+
+    /// <summary>
+    /// Heartbeat hacia el Registry de ArcheaAge (lista de servers con players online en el launcher).
+    /// Desactivado por defecto; se activa con Registry.Enabled=true.
+    /// </summary>
+    public class RegistryConfig
+    {
+        public bool Enabled { get; set; } = false;
+        public string Url { get; set; } = "http://localhost:5080";
+        public string Token { get; set; } = "dev-secret";
+        public string Version { get; set; } = "1.2";
+        public string ServerId { get; set; } = "eu-1";
+        public string ServerName { get; set; } = "ArcheaAge EU-1";
+        public int MaxPlayers { get; set; } = 500;
+        public int IntervalSeconds { get; set; } = 15;
     }
 }

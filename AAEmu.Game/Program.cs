@@ -113,6 +113,7 @@ public static class Program
                 services.AddSingleton<IHostedService, GameService>();
                 services.AddSingleton<IHostedService, WebApiService>();
                 services.AddSingleton<IHostedService, DiscordBotService>();
+                services.AddSingleton<IHostedService, RegistryHeartbeatService>();
 
                 // -- Singleton<T>-based managers (AAEmu.Game.Core.Managers) --
                 services.AddSingleton<AccessLevelManager>();
